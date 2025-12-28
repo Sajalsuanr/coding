@@ -7,7 +7,7 @@ if (  percentage>=90 )
 {
     printf(" %f is distinction ", percentage); 
 }
-
+6
     else if ( percentage <=80 && percentage>70) 
     {
     printf( " %f is first division", percentage); 

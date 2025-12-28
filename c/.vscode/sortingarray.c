@@ -26,5 +26,4 @@ int main () {
 printf( " \n the numbers in ascending order are:\n");
 for (i=0; i<n; i++)
 printf(" %d \t", num[i]);
-return 0;
-}
+return 
